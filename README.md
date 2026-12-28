@@ -7,10 +7,10 @@
 | 위치 | 내용 |
 | --- | --- |
 | `index.html` | 페이지 내용(글, 이미지 순서). 섹션마다 주석이 있습니다. |
-| `css/style.css` | 디자인. 맨 아래 `모바일` 영역이 1000px 이하 화면용입니다. |
+| `css/style.css` | 디자인. 맨 아래 `모바일` 영역이 1100px 이하 화면용입니다. |
 | `js/main.js` | 스크롤 등장 효과 |
 | `images/` | 이미지 |
-| `fonts/` | Pretendard, Inter, Min Sans, 온글잎 박다현체 |
+| `fonts/` | Pretendard, Inter, Noto Sans KR, Min Sans, 온글잎 박다현체 |
 
 ## 이미지 교체하기
 
