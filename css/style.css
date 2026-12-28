@@ -33,7 +33,7 @@ section { position: relative; }
 
 /* 공통 섹션 제목 */
 .head { text-align: center; color: #fff; position: relative; z-index: 2; }
-.head h2 { font: 900 4rem/1.2 var(--en); }
+.head h2 { font: 700 4rem/1.2 var(--ko); }
 .head p { font: 400 2.8rem/4rem var(--en); letter-spacing: -.02em; white-space: nowrap; margin-top: 4.4rem; }
 
 /* 손그림 장식: --x, --y, --w 는 피그마 좌표 ÷ 10 */
@@ -57,7 +57,7 @@ section { position: relative; }
 .crayon-line { position: absolute; left: 0; top: 120rem; width: 170rem; }
 .problem-phones { position: absolute; left: 20.6rem; top: 161.8rem; width: 66.8rem; }
 .problem-text { position: absolute; left: 88.1rem; top: 173.6rem; color: #fff; }
-.problem-text h2 { font-weight: 800; font-size: 7.5rem; line-height: 1.4; letter-spacing: -.04em; }
+.problem-text h2 { font-weight: 600; font-size: 7.5rem; line-height: 1.4; letter-spacing: -.04em; }
 .problem-text p { font-weight: 500; font-size: 3rem; line-height: 1.5; letter-spacing: -.04em; opacity: .9; margin-top: 5rem; white-space: nowrap; }
 .insights-head { position: absolute; left: 0; right: 0; top: 255.8rem; }
 .insights-head p { margin-top: 4.8rem; }
@@ -66,12 +66,16 @@ section { position: relative; }
 .insights { height: 100.6rem; background: var(--pink-light); overflow: hidden; }
 .insights-bg { position: absolute; left: 24.5rem; top: 7.9rem; width: 145.6rem; font: 600 5rem/12rem var(--en); color: #b28493; opacity: .18; word-break: break-all; }
 .insights-center { position: absolute; left: 0; right: 0; top: 34.3rem; text-align: center; z-index: 1; }
-.insights-center h3 { font: 600 8rem/10.7rem var(--en); }
+.insights-center h3 { font: 600 8rem/10.7rem var(--ko); }
 .insights-center em { color: var(--pink-default); }
 .insights-center p { font-size: 2.2rem; line-height: 1.5; margin-top: 2.4rem; white-space: pre; position: relative; left: -1.4rem; }
 .bubble { position: absolute; width: 36.8rem; height: 19.6rem; padding-top: 3.2rem; border-radius: 2rem; background: var(--bubble); color: #fff; text-align: center; font-weight: 500; font-size: 2rem; line-height: 3.3rem; white-space: nowrap; filter: drop-shadow(0 .4rem .4rem rgb(0 0 0 / .25)); }
 .bubble::after { content: ""; position: absolute; left: var(--tail); top: calc(100% - 1px); width: 4.4rem; height: 3.2rem; background: inherit; clip-path: polygon(0 0, 100% 0, 50% 100%); }
 .bubble.up::after { top: auto; bottom: calc(100% - 1px); clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+/* 말풍선 둥둥: --float 는 위아래 움직임 폭, 시간은 말풍선마다 조금씩 다르게 */
+.bubble { --float: 1rem; animation: float var(--t) ease-in-out var(--d) infinite alternate; }
+.b1 { --t: 1.7s; --d: -.4s; } .b2 { --t: 1.9s; --d: -1.5s; } .b3 { --t: 1.6s; --d: -1s; } .b4 { --t: 1.8s; --d: -.9s; } .b5 { --t: 2s; --d: -.1s; }
+@keyframes float { from { transform: translateY(var(--float)); } to { transform: translateY(calc(var(--float) * -1)); } }
 .stars { display: block; font-weight: 300; font-size: 2.6rem; line-height: 2.6rem; letter-spacing: .1em; margin-bottom: 2.4rem; }
 .b5 { padding-top: 3.9rem; }
 .b5 .stars { margin-bottom: 2.8rem; }
@@ -86,7 +90,7 @@ section { position: relative; }
 .goal-photo { width: 100%; height: 89.3rem; object-fit: cover; }
 .goal-text { text-align: center; padding-top: 28.9rem; white-space: nowrap; }
 .eyebrow { font: 900 3.2rem/1.25 var(--en); color: var(--pink-default); }
-.goal h2 { font-weight: 700; font-size: 5.5rem; line-height: 1.4; letter-spacing: -.04em; margin-top: 4.1rem; position: relative; left: -.8rem; white-space: pre; }
+.goal h2 { font-weight: 600; font-size: 5.5rem; line-height: 1.4; letter-spacing: -.04em; margin-top: 4.1rem; position: relative; left: -.8rem; white-space: pre; }
 .goal h2 + p { font-size: 2.2rem; line-height: 1.5; letter-spacing: -.04em; opacity: .9; margin: 3.1rem auto 0; white-space: nowrap; }
 
 /* 4. 퍼소나 ----------------------------------------------------------------- */
@@ -161,7 +165,8 @@ section { position: relative; }
 .guide .head p, .uikit .head p { margin-top: 4.6rem; }
 .guide .head h2 { padding-left: 1.3rem; }
 .uikit .head { padding-left: 3.5rem; }
-.guide h3 { font: 600 3rem/4rem var(--en); color: #fff; }
+.guide h3 { font: 600 3rem/4rem var(--ko); color: #fff; padding-left: .2rem; }
+.guide-right h3 { padding-left: .4rem; }
 .guide-grid { position: absolute; left: 15.6rem; top: 46rem; display: grid; grid-template-columns: 84rem 77.9rem; }
 .typo { font: 600 16.5rem/22rem "Min Sans", var(--en); color: #fff; letter-spacing: -.02em; margin: 3.2rem 0 0 2.2rem; }
 .typo span { display: block; height: 24.6rem; }
@@ -198,8 +203,8 @@ section { position: relative; }
 /* 9. 리뉴얼 결과 ------------------------------------------------------------- */
 .result { height: 156.4rem; padding-top: 16.3rem; background: linear-gradient(#fff 54%, var(--pink)); }
 .result .head { color: #000; }
-.result .head h2 { font: 700 10rem/11.9rem var(--ko); }
-.result .head p { margin-top: 8rem; }
+.result .head h2 { font: 600 9.5rem/11.3rem var(--ko); }
+.result .head p { margin-top: 8.6rem; }
 .result-phones { position: absolute; left: 20.8rem; top: 49.8rem; width: 150.4rem; }
 
 /* 10. As is / To be --------------------------------------------------------- */
@@ -217,7 +222,7 @@ section { position: relative; }
 .arrow { width: 2.6rem; margin: 46.8rem 3.7rem 0; align-self: flex-start; }
 .feature-text { width: 64.7rem; margin-left: 9.3rem; padding-top: calc(var(--top) * 1rem); color: #fff; }
 .reverse .feature-text { margin: 0 auto 0 0; }
-.feature-text h3 { font-weight: 700; font-size: 6rem; line-height: 7.2rem; letter-spacing: -.02em; white-space: nowrap; }
+.feature-text h3 { font-weight: 600; font-size: 6rem; line-height: 7.2rem; letter-spacing: -.02em; white-space: nowrap; }
 .feature-text p { font-size: 2.7rem; line-height: 1.5; letter-spacing: -.02em; margin-top: 4.3rem; white-space: nowrap; }
 
 /* 11. 클로징 ---------------------------------------------------------------- */
@@ -291,6 +296,7 @@ section { position: relative; }
   .bubbles { position: relative; display: grid; gap: 3.6rem; max-width: 40rem; margin: 3.6rem auto 0; }
   .bubble, .bubble.up { position: relative; left: 0; top: 0; width: 31rem; height: auto; padding: 1.8rem 1rem; border-radius: 1.6rem; font-size: 1.45rem; line-height: 1.6; --tail: 3.2rem; }
   .bubble .stars { margin-bottom: 1rem; }
+  .bubble { --float: .7rem; }
   .bubble:nth-child(even) { justify-self: end; --tail: 24.4rem; }
   .bubble::after, .bubble.up::after { width: 2.6rem; height: 1.7rem; top: calc(100% - 1px); bottom: auto; clip-path: polygon(0 0, 100% 0, 50% 100%); }
   .stars { font-size: 1.8rem; line-height: 1.8rem; }
@@ -379,4 +385,5 @@ section { position: relative; }
 
 @media (prefers-reduced-motion: reduce) {
   .js [data-reveal] { opacity: 1; translate: none; transition: none; }
+  .bubble { animation: none; }
 }
