@@ -231,6 +231,12 @@ section { position: relative; }
 .closing-text img { width: 54.4rem; }
 .closing-text p { font: 400 4rem/4.3rem var(--hand); letter-spacing: .02em; margin: 4.2rem 0 0 2.9rem; }
 
+/* 맨 위로 버튼 ---------------------------------------------------------------- */
+.to-top { position: fixed; right: clamp(16px, 2vw, 40px); bottom: clamp(16px, 2vw, 40px); z-index: 10; display: grid; place-items: center; width: 52px; height: 52px; border: 0; border-radius: 50%; background: #fff; color: var(--pink); box-shadow: 0 2px 12px rgb(0 0 0 / .18); cursor: pointer; opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s, background-color .2s, color .2s; }
+.to-top.show { opacity: 1; visibility: visible; }
+.to-top:focus-visible { outline: 3px solid #000; outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
+@media (hover: hover) { .to-top:hover { background: var(--pink); color: #fff; } }
+
 /* 스크롤 등장 효과 (JS가 켜져 있을 때만) -------------------------------------- */
 .js [data-reveal] { opacity: 0; translate: 0 3rem; transition: opacity .7s ease-out, translate .7s cubic-bezier(.2, .7, .2, 1); }
 .js [data-reveal].on { opacity: 1; translate: 0 0; }
@@ -320,6 +326,8 @@ section { position: relative; }
   .notes, .p2 .notes { grid-template-columns: 1fr; gap: 2rem; padding: 0; margin-top: 2.4rem; }
   .notes h4 { font-size: 1.5rem; }
   .notes p { font-size: 1.45rem; line-height: 1.6; margin-top: .5rem; white-space: normal; }
+
+  .to-top { width: 46px; height: 46px; }
 
   .journey { padding: 7rem 0 6rem; }
   .swipe-hint { display: block; text-align: center; font-size: 1.3rem; color: var(--pink); margin-top: 2.4rem; }
