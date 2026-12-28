@@ -10,7 +10,7 @@
 | `css/style.css` | 디자인. 맨 아래 `모바일` 영역이 1100px 이하 화면용입니다. |
 | `js/main.js` | 스크롤 등장 효과 |
 | `images/` | 이미지 |
-| `fonts/` | Pretendard, Inter, Noto Sans KR, Min Sans, 온글잎 박다현체 |
+| `fonts/` | Pretendard, Min Sans, 온글잎 박다현체 |
 
 ## 이미지 교체하기
 

@@ -5,7 +5,6 @@
    1100px 이하는 맨 아래 "모바일" 영역의 스타일이 적용됩니다.
    ========================================================================== */
 
-@font-face { font-family: "Inter"; src: url(../fonts/Inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Ownglyph PDH"; src: url(../fonts/OwnglyphPDH.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Min Sans"; src: url(../fonts/MinSans-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
 @font-face { font-family: "Min Sans"; src: url(../fonts/MinSans-Light.woff2) format("woff2"); font-weight: 300; font-display: swap; }
@@ -18,7 +17,6 @@
   --bubble: #38131f;
   --cream: #f8fba2;
   --ko: "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  --en: "Inter", "Noto Sans KR Web", var(--ko); /* 피그마는 Inter의 한글을 Noto Sans KR로 표시합니다 */
   --hand: "Ownglyph PDH", var(--ko);
 }
 
@@ -34,7 +32,7 @@ section { position: relative; }
 /* 공통 섹션 제목 */
 .head { text-align: center; color: #fff; position: relative; z-index: 2; }
 .head h2 { font: 700 4rem/1.2 var(--ko); }
-.head p { font: 400 2.8rem/4rem var(--en); letter-spacing: -.02em; white-space: nowrap; margin-top: 4.4rem; }
+.head p { font: 400 2.8rem/4rem var(--ko); letter-spacing: -.02em; white-space: nowrap; margin-top: 4.4rem; }
 
 /* 손그림 장식: --x, --y, --w 는 피그마 좌표 ÷ 10 */
 .dd { position: absolute; left: calc(var(--x) * 1rem); top: calc(var(--y) * 1rem); width: calc(var(--w) * 1rem); pointer-events: none; z-index: 3; }
@@ -64,7 +62,7 @@ section { position: relative; }
 
 /* 2. 사용자 반응 ------------------------------------------------------------ */
 .insights { height: 100.6rem; background: var(--pink-light); overflow: hidden; }
-.insights-bg { position: absolute; left: 24.5rem; top: 7.9rem; width: 145.6rem; font: 600 5rem/12rem var(--en); color: #b28493; opacity: .18; word-break: break-all; }
+.insights-bg { position: absolute; left: 24.5rem; top: 7.9rem; width: 145.6rem; font: 600 5rem/12rem var(--ko); color: #b28493; opacity: .18; word-break: break-all; }
 .insights-center { position: absolute; left: 0; right: 0; top: 34.3rem; text-align: center; z-index: 1; }
 .insights-center h3 { font: 600 8rem/10.7rem var(--ko); }
 .insights-center em { color: var(--pink-default); }
@@ -89,7 +87,7 @@ section { position: relative; }
 .goal { display: grid; grid-template-columns: 97.4fr 94.6fr; background: #fff; height: 89.3rem; }
 .goal-photo { width: 100%; height: 89.3rem; object-fit: cover; }
 .goal-text { text-align: center; padding-top: 28.9rem; white-space: nowrap; }
-.eyebrow { font: 900 3.2rem/1.25 var(--en); color: var(--pink-default); }
+.eyebrow { font: 700 3.2rem/1.25 var(--ko); color: var(--pink-default); }
 .goal h2 { font-weight: 600; font-size: 5.5rem; line-height: 1.4; letter-spacing: -.04em; margin-top: 4.1rem; position: relative; left: -.8rem; white-space: pre; }
 .goal h2 + p { font-size: 2.2rem; line-height: 1.5; letter-spacing: -.04em; opacity: .9; margin: 3.1rem auto 0; white-space: nowrap; }
 
@@ -168,7 +166,7 @@ section { position: relative; }
 .guide h3 { font: 600 3rem/4rem var(--ko); color: #fff; padding-left: .2rem; }
 .guide-right h3 { padding-left: .4rem; }
 .guide-grid { position: absolute; left: 15.6rem; top: 46rem; display: grid; grid-template-columns: 84rem 77.9rem; }
-.typo { font: 600 16.5rem/22rem "Min Sans", var(--en); color: #fff; letter-spacing: -.02em; margin: 3.2rem 0 0 2.2rem; }
+.typo { font: 600 16.5rem/22rem "Min Sans", var(--ko); color: #fff; letter-spacing: -.02em; margin: 3.2rem 0 0 2.2rem; }
 .typo span { display: block; height: 24.6rem; }
 .typo .light { font-weight: 300; letter-spacing: 0; height: 25.4rem; }
 .typo + h3 { margin-top: .6rem; }
@@ -176,8 +174,8 @@ section { position: relative; }
 .colors div { padding: 2.95rem 3.75rem; }
 .colors .c1 { flex: none; width: 50.15rem; background: var(--pink-default); color: var(--pink-light); }
 .colors .c2 { flex: 1; background: #fff0f5; color: var(--pink); padding-left: 2.8rem; }
-.colors dt { font: 500 3rem/4rem var(--en); }
-.colors dd { font: 300 1.5rem/2rem var(--en); margin: .5rem 0 0 .1rem; }
+.colors dt { font: 500 3rem/4rem var(--ko); }
+.colors dd { font: 300 1.5rem/2rem var(--ko); margin: .5rem 0 0 .1rem; }
 .colors .c2 dd { margin-top: .7rem; }
 .mood { position: relative; width: 77.9rem; height: 80.9rem; margin-top: 6.1rem; border-radius: 2rem; overflow: hidden; }
 .mood img { position: absolute; object-fit: cover; }
