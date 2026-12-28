@@ -9,6 +9,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="10X10 Renewal | 텐바이텐 UI/UX 리뉴얼">
 <meta property="og:description" content="원하는 문구를 더 쉽고 직관적으로 탐색하는 텐바이텐">
+<script>
+// 로고 필기 효과 준비: 써지기 전에 완성된 로고가 먼저 보이지 않게 합니다
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('logo-wait');
+  setTimeout(() => document.documentElement.classList.remove('logo-wait'), 7000);
+}
+</script>
 <link rel="icon" type="image/webp" href="images/icons/home.webp">
 <link rel="preload" as="image" href="images/hero/hero-bg.webp">
 <link rel="stylesheet" href="fonts/pretendard.css">
@@ -23,7 +30,7 @@
     <img class="hero-bg" src="images/hero/hero-bg.webp" alt="">
     <h1 class="hero-title">
       <span class="hero-copy">취향 탐색이 쉬워지는 순간!</span>
-      <img src="images/logo/logo-yellow.webp" alt="10X10 텐바이텐">
+      <span class="logo-write"><img src="images/logo/logo-yellow.webp" alt="10X10 텐바이텐"><svg viewBox="0 0 927 170" aria-hidden="true"><mask id="logo-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="927" height="170"><path pathLength="1" style="--at:0.1s;--for:0.2s" d="M18 100L-16 55L33 91L-0 46L49 82L15 37L64 72L30 27L79 63L46 18L95 53L61 8L110 44L76 -1L125 34"/><path pathLength="1" style="--at:0.3s;--for:0.3s" d="M69 -6L129 -11L69 12L129 7L69 30L129 25L69 48L129 43L69 66L129 61L69 84L129 79L69 102L129 97L69 120L129 115L69 138L129 133L69 156L129 151L69 174L129 169"/><path pathLength="1" style="--at:0.65s;--for:0.65s" d="M328 -4L333 62L310 -4L315 62L292 -4L297 62L274 -4L279 62L256 -4L261 62L238 -4L243 62L220 -4L225 62L202 -4L207 62L184 -4L189 62L166 -4L171 62L152 13L218 8L152 31L218 26L152 49L218 44L152 67L218 62L152 85L218 80L152 103L218 98L152 121L218 116L152 139L218 134L152 157L218 152L169 173L164 107L187 173L182 107L205 173L200 107L223 173L218 107L241 173L236 107L259 173L254 107L277 173L272 107L295 173L290 107L313 173L308 107L331 173L326 107L344 156L278 161L344 138L278 143L344 120L278 125L344 102L278 107L344 84L278 89L344 66L278 71L344 48L278 53L344 30L278 35L344 12L278 17"/><path pathLength="1" style="--at:1.35s;--for:0.32s" d="M350 24L410 -46L363 36L423 -34L376 49L436 -21L389 61L449 -9L402 74L462 3L415 86L475 16L428 98L488 28L441 111L501 41L454 123L514 53L467 136L527 65L481 148L540 78L494 160L553 90L507 173L566 103L520 185L579 115L533 198L592 127L546 210L605 140"/><path pathLength="1" style="--at:1.7s;--for:0.32s" d="M547 -43L614 21L534 -30L601 33L520 -18L587 45L507 -5L574 58L494 7L561 70L481 19L548 83L468 32L535 95L455 44L522 107L442 57L509 120L429 69L496 132L416 81L483 145L403 94L470 157L390 106L457 169L377 119L444 182L364 131L431 194L351 143L418 207"/><path pathLength="1" style="--at:2.05s;--for:0.18s" d="M610 100L576 55L625 91L592 46L641 82L607 37L656 72L622 27L671 63L638 18L687 53L653 8L702 44L668 -1L717 34"/><path pathLength="1" style="--at:2.23s;--for:0.27s" d="M661 -6L721 -11L661 12L721 7L661 30L721 25L661 48L721 43L661 66L721 61L661 84L721 79L661 102L721 97L661 120L721 115L661 138L721 133L661 156L721 151L661 174L721 169"/><path pathLength="1" style="--at:2.5s;--for:0.45s" d="M919 -4L924 62L901 -4L906 62L883 -4L888 62L865 -4L870 62L847 -4L852 62L829 -4L834 62L811 -4L816 62L793 -4L798 62L775 -4L780 62L757 -4L762 62L743 13L809 8L743 31L809 26L743 49L809 44L743 67L809 62L743 85L809 80L743 103L809 98L743 121L809 116L743 139L809 134L743 157L809 152L760 173L755 107L778 173L773 107L796 173L791 107L814 173L809 107L832 173L827 107L850 173L845 107L868 173L863 107L886 173L881 107L904 173L899 107L922 173L917 107L935 156L869 161L935 138L869 143L935 120L869 125L935 102L869 107L935 84L869 89L935 66L869 71L935 48L869 53L935 30L869 35L935 12L869 17"/></mask><image href="images/logo/logo-yellow.webp" width="927" height="170" mask="url(#logo-mask)"/></svg></span>
     </h1>
     <img class="toy diary" src="images/hero/diary.webp" alt="">
     <img class="toy frog-pink" src="images/hero/frog-pink.webp" alt="">
@@ -100,6 +107,9 @@
   <div class="persona-list">
     <article class="persona-card p1">
       <img class="avatar" src="images/persona/persona-1.webp" alt="" loading="lazy">
+      <img class="dd dd-drop-1 mo-drip" src="images/doodles/drop-1.webp" alt="" loading="lazy" style="--x:24.9;--y:-15;--w:3.4">
+      <img class="dd dd-drop-2 mo-drip" src="images/doodles/drop-2.webp" alt="" loading="lazy" style="--x:20;--y:-7.4;--w:4.4">
+      <img class="dd dd-drop-3 mo-drip" src="images/doodles/drop-3.webp" alt="" loading="lazy" style="--x:52.6;--y:-7.4;--w:4.4">
       <h3>감성 문구를 즐기는 기존 사용자</h3>
       <p class="who">김민지<i>&nbsp;&nbsp;</i>23세<i>&nbsp;&nbsp;</i>대학교 4학년</p>
       <ul class="tags"><li>#감성소비러</li><li>#다꾸러버</li><li>#소확행</li></ul>
@@ -111,6 +121,9 @@
     </article>
     <article class="persona-card p2">
       <img class="avatar" src="images/persona/persona-2.webp" alt="" loading="lazy">
+      <img class="dd dd-swirl-1 mo-swirl" src="images/doodles/swirl-1.webp" alt="" loading="lazy" style="--x:26;--y:-20;--w:6.8">
+      <img class="dd dd-swirl-2 mo-swirl" src="images/doodles/swirl-2.webp" alt="" loading="lazy" style="--x:23.8;--y:-5.8;--w:5.6">
+      <img class="dd dd-swirl-3 mo-swirl" src="images/doodles/swirl-3.webp" alt="" loading="lazy" style="--x:54;--y:-11.4;--w:8.6">
       <h3>처음 사용하는 신규 사용자</h3>
       <p class="who">박정훈<i>&nbsp;&nbsp;</i>34세<i>&nbsp;&nbsp;</i>카페 창업자</p>
       <ul class="tags"><li>#트렌드민감</li><li>#빠른쇼핑선호</li><li>#감성카페사장님</li></ul>
@@ -121,12 +134,6 @@
       </div>
     </article>
   </div>
-  <img class="dd dd-drop-1" src="images/doodles/drop-1.webp" alt="" loading="lazy" style="--x:39.9;--y:40.5;--w:3.4">
-  <img class="dd dd-drop-2" src="images/doodles/drop-2.webp" alt="" loading="lazy" style="--x:35;--y:48.1;--w:4.4">
-  <img class="dd dd-drop-3" src="images/doodles/drop-3.webp" alt="" loading="lazy" style="--x:67.6;--y:48.1;--w:4.4">
-  <img class="dd dd-swirl-1" src="images/doodles/swirl-1.webp" alt="" loading="lazy" style="--x:125;--y:46.7;--w:6.8">
-  <img class="dd dd-swirl-2" src="images/doodles/swirl-2.webp" alt="" loading="lazy" style="--x:122.8;--y:60.9;--w:5.6">
-  <img class="dd dd-swirl-3" src="images/doodles/swirl-3.webp" alt="" loading="lazy" style="--x:153;--y:55.3;--w:8.6">
 </section>
 
 <!-- 5. 저니맵 -->
@@ -159,7 +166,19 @@
     <h2>&nbsp;Concept Keywords <br>Icon Style Guide</h2>
     <p>텐바이텐의 아기자기한 분위기를 살릴 수 있도록 핸드드로잉 기반의 아이콘 스타일을 설정했습니다.</p>
   </header>
-  <ul class="keywords"><li>Doodle</li><li>Hand-drawn</li><li>Minimal</li></ul>
+  <ul class="keywords">
+    <li>Doodle
+      <img class="dd dd-rays-gold-1 mo-ray" src="images/doodles/rays-gold-1.webp" alt="" loading="lazy" style="--x:-8.2;--y:-6.7;--w:11.2">
+    </li>
+    <li>Hand-drawn
+      <img class="dd dd-star-gold-1 mo-twinkle" src="images/doodles/star-gold-1.webp" alt="" loading="lazy" style="--x:-8.6;--y:-4.9;--w:6">
+      <img class="dd dd-star-gold-2 mo-twinkle" src="images/doodles/star-gold-2.webp" alt="" loading="lazy" style="--x:35.9;--y:9.1;--w:6">
+      <img class="dd dd-heart-coral mo-beat" src="images/doodles/heart-coral.webp" alt="" loading="lazy" style="--x:42.3;--y:5.3;--w:4.6">
+    </li>
+    <li>Minimal
+      <img class="dd dd-rays-gold-2 mo-ray" src="images/doodles/rays-gold-2.webp" alt="" loading="lazy" style="--x:21;--y:5.5;--w:11.2">
+    </li>
+  </ul>
   <ul class="icons" data-reveal>
     <li><img src="images/icons/week.webp" alt="다이어리/플래너" loading="lazy" style="--w:12.6"></li>
     <li><img src="images/icons/sticker.webp" alt="다꾸/스티커" loading="lazy" style="--w:13.2"></li>
@@ -177,11 +196,6 @@
     <li><img src="images/icons/palette.webp" alt="미술도구" loading="lazy" style="--w:12.1"></li>
     <li><img src="images/icons/heart.webp" alt="나의 위시" loading="lazy" style="--w:12.2"></li>
   </ul>
-  <img class="dd dd-rays-gold-1" src="images/doodles/rays-gold-1.webp" alt="" loading="lazy" style="--x:31.4;--y:87.4;--w:11.2">
-  <img class="dd dd-star-gold-1" src="images/doodles/star-gold-1.webp" alt="" loading="lazy" style="--x:67.8;--y:79.2;--w:6">
-  <img class="dd dd-star-gold-2" src="images/doodles/star-gold-2.webp" alt="" loading="lazy" style="--x:112.3;--y:93.2;--w:6">
-  <img class="dd dd-heart-coral" src="images/doodles/heart-coral.webp" alt="" loading="lazy" style="--x:118.7;--y:89.4;--w:4.6">
-  <img class="dd dd-rays-gold-2" src="images/doodles/rays-gold-2.webp" alt="" loading="lazy" style="--x:153.2;--y:99.6;--w:11.2">
 </section>
 
 <!-- 7. 디자인 가이드 -->
@@ -260,10 +274,10 @@
       <h3>찾기 쉬운 카테고리 탐색</h3>
       <p>각 카테고리의 특징을 담은 아이콘을 새롭게 제작하고 재배치했<br class="pc">어요. 텍스트만으로는 구분하기 어려웠던 정보를 한눈에 이해할 <br class="pc">수 있도록 개선했습니다.</p>
     </div>
-    <img class="dd dd-rays-yellow-1" src="images/doodles/rays-yellow-1.webp" alt="" loading="lazy" style="--x:101.8;--y:-1;--w:10">
-    <img class="dd dd-star-yellow-5" src="images/doodles/star-yellow-5.webp" alt="" loading="lazy" style="--x:154;--y:23.8;--w:4.6">
-    <img class="dd dd-star-yellow-4" src="images/doodles/star-yellow-4.webp" alt="" loading="lazy" style="--x:168.4;--y:32.4;--w:5.8">
-    <img class="dd dd-spark-pink-3" src="images/doodles/spark-pink-3.webp" alt="" loading="lazy" style="--x:172.7;--y:29.7;--w:3.6">
+    <img class="dd dd-rays-yellow-1 mo-ray" src="images/doodles/rays-yellow-1.webp" alt="" loading="lazy" style="--x:101.8;--y:-1;--w:10">
+    <img class="dd dd-star-yellow-5 mo-twinkle" src="images/doodles/star-yellow-5.webp" alt="" loading="lazy" style="--x:154;--y:23.8;--w:4.6">
+    <img class="dd dd-star-yellow-4 mo-twinkle" src="images/doodles/star-yellow-4.webp" alt="" loading="lazy" style="--x:168.4;--y:32.4;--w:5.8">
+    <img class="dd dd-spark-pink-3 mo-sway" src="images/doodles/spark-pink-3.webp" alt="" loading="lazy" style="--x:172.7;--y:29.7;--w:3.6">
   </article>
   <article class="feature reverse">
     <div class="screens" data-reveal>
@@ -275,8 +289,8 @@
       <h3>더 즐겁게 기록하는 경험</h3>
       <p>상품 탐색에 머무르지 않고, 사용자가 직접 다꾸 기록을 공유하<br class="pc">고 소통할 수 있는 커뮤니티 중심 공간으로 재구성했어요. 취향<br class="pc">에 맞는 상품 추천과 단독 특가, 솔직한 리뷰를 함께 제공해 더<br class="pc">욱 풍부한 다이어리 경험을 만들 수 있도록 했어요.</p>
     </div>
-    <img class="dd dd-rays-yellow-1" src="images/doodles/rays-yellow-1.webp" alt="" loading="lazy" style="--x:174.8;--y:-0.9;--w:10">
-    <img class="dd dd-hearts-pink" src="images/doodles/hearts-pink.webp" alt="" loading="lazy" style="--x:70.4;--y:32.1;--w:8.4">
+    <img class="dd dd-rays-yellow-1 mo-ray" src="images/doodles/rays-yellow-1.webp" alt="" loading="lazy" style="--x:174.8;--y:-0.9;--w:10">
+    <img class="dd dd-hearts-pink mo-beat" src="images/doodles/hearts-pink.webp" alt="" loading="lazy" style="--x:70.4;--y:32.1;--w:8.4">
   </article>
   <article class="feature">
     <div class="screens" data-reveal>
@@ -288,10 +302,10 @@
       <h3>취향을 반영한 추천 경험</h3>
       <p>단순히 상품을 보여주는 대신 사용자에게 먼저 말을 걸어주는 <br class="pc">화면으로 바꿨어요. 핸드드로잉 스타일의 일러스트와 취향 기반 <br class="pc">추천을 더해 더욱 친근하고 개인화된 경험을 제공했어요.</p>
     </div>
-    <img class="dd dd-rays-yellow-1" src="images/doodles/rays-yellow-1.webp" alt="" loading="lazy" style="--x:101.1;--y:-0.5;--w:10">
-    <img class="dd dd-rays-yellow-5" src="images/doodles/rays-yellow-5.webp" alt="" loading="lazy" style="--x:143.4;--y:23.7;--w:5.6">
-    <img class="dd dd-star-line-1" src="images/doodles/star-line-1.webp" alt="" loading="lazy" style="--x:168.8;--y:30.3;--w:5.8">
-    <img class="dd dd-spark-pink-4" src="images/doodles/spark-pink-4.webp" alt="" loading="lazy" style="--x:172.9;--y:28.6;--w:2.4">
+    <img class="dd dd-rays-yellow-1 mo-ray" src="images/doodles/rays-yellow-1.webp" alt="" loading="lazy" style="--x:101.1;--y:-0.5;--w:10">
+    <img class="dd dd-rays-yellow-5 mo-ray" src="images/doodles/rays-yellow-5.webp" alt="" loading="lazy" style="--x:143.4;--y:23.7;--w:5.6">
+    <img class="dd dd-star-line-1 mo-sway" src="images/doodles/star-line-1.webp" alt="" loading="lazy" style="--x:168.8;--y:30.3;--w:5.8">
+    <img class="dd dd-spark-pink-4 mo-sway" src="images/doodles/spark-pink-4.webp" alt="" loading="lazy" style="--x:172.9;--y:28.6;--w:2.4">
   </article>
   <article class="feature reverse">
     <div class="screens" data-reveal>
@@ -303,10 +317,10 @@
       <h3>더 쉽게 관리하는 마이페이지</h3>
       <p>복잡한 마일리지 중심 화면 대신 자주 사용하는 혜택과 쇼핑 정<br class="pc">보를 보기 쉽게 재구성했어요. 등급 달성 과정을 시각화해 사용<br class="pc">자가 목표를 더욱 쉽고 재미있게 확인할 수 있도록 했어요.</p>
     </div>
-    <img class="dd dd-rays-yellow-4" src="images/doodles/rays-yellow-4.webp" alt="" loading="lazy" style="--x:175;--y:-0.2;--w:10.2">
-    <img class="dd dd-star-line-2" src="images/doodles/star-line-2.webp" alt="" loading="lazy" style="--x:75.1;--y:27.9;--w:6.4">
-    <img class="dd dd-spark-pink-5" src="images/doodles/spark-pink-5.webp" alt="" loading="lazy" style="--x:80.3;--y:30.1;--w:2.6">
-    <img class="dd dd-underline" src="images/doodles/underline.webp" alt="" loading="lazy" style="--x:14;--y:38.1;--w:20.6">
+    <img class="dd dd-rays-yellow-4 mo-ray" src="images/doodles/rays-yellow-4.webp" alt="" loading="lazy" style="--x:175;--y:-0.2;--w:10.2">
+    <img class="dd dd-star-line-2 mo-sway" src="images/doodles/star-line-2.webp" alt="" loading="lazy" style="--x:75.1;--y:27.9;--w:6.4">
+    <img class="dd dd-spark-pink-5 mo-sway" src="images/doodles/spark-pink-5.webp" alt="" loading="lazy" style="--x:80.3;--y:30.1;--w:2.6">
+    <img class="dd dd-underline mo-draw" src="images/doodles/underline.webp" alt="" loading="lazy" style="--x:14;--y:38.1;--w:20.6">
   </article>
 </section>
 
