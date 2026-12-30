@@ -43,6 +43,19 @@
   });
   document.querySelectorAll('[class*="mo-"]').forEach((el) => doodles.observe(el));
 
+  // 퍼소나 카드, 저니맵: 화면에 들어오면 한 번만 등장
+  const enter = (trigger, target, bottom) => {
+    target.classList.add('wait');
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      io.disconnect();
+      target.classList.replace('wait', 'in');
+    }, { rootMargin: `0px 0px -${bottom}% 0px` }); // 화면 아래에서 이만큼 올라오면 시작
+    io.observe(trigger);
+  };
+  document.querySelectorAll('.persona-card').forEach((card) => enter(card, card, 20));
+  enter(document.querySelector('.row-emotion'), document.querySelector('.journey-map'), 35);
+
   // 로고가 다 써진 다음, 색연필 끝이 화면에 들어오면 선을 긋기
   const intro = document.querySelector('.intro');
   const crayon = document.querySelector('.crayon');
